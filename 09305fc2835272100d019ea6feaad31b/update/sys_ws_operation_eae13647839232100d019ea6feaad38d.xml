@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json,application/xml,text/xml</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl/>
+        <http_method>GET</http_method>
+        <name>GetIncident</name>
+        <operation_script><![CDATA[(function process( /*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+    //0. Set Variables
+    var responseBody = {};
+
+    //1. Capture request parameters
+    var appid = request.pathParams["APPID"];
+
+    //1. Go to Mapping Table and Check if there is any matching record
+    var grMapping = new GlideRecord("x_1897089_integr_0_mapping");
+    grMapping.addQuery("active", true);
+    grMapping.addQuery("direction", "inbound");
+    grMapping.addQuery("httpmethod", "GET");
+    grMapping.addQuery("appid", appid);
+    grMapping.query();
+
+	var mappingSysID="";
+	var mappingTemplate="";
+    if (grMapping.next()) {
+       mappingSysID = grMapping["sys_id"];
+	   mappingTemplate=JSON.parse(grMapping["template"]);
+    }
+
+
+    responseBody["name"] = mappingTemplate.incidentnumber;
+    responseBody["description"] = mappingSysID;
+
+    setResponseWithResult(response, responseBody);
+
+
+})(request, response);
+
+
+
+function setResponseWithResult(response, responseBody) {
+    response.setBody(responseBody);
+}
+
+function setResponseWithoutResult(response, responseBody) {
+    response.setContentType("application/json");
+    response.setStatus(200);
+    response.getStreamWriter().writeString(JSON.stringify(responseBody));
+}]]></operation_script>
+        <operation_uri>/api/x_1897089_integr_0/kkif/{APPID}/incident</operation_uri>
+        <produces>application/json,application/xml,text/xml</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/{APPID}/incident</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-12 10:02:10</sys_created_on>
+        <sys_id>eae13647839232100d019ea6feaad38d</sys_id>
+        <sys_mod_count>31</sys_mod_count>
+        <sys_name>GetIncident</sys_name>
+        <sys_package display_value="IntegrationFramework" source="x_1897089_integr_0">09305fc2835272100d019ea6feaad31b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</sys_scope>
+        <sys_update_name>sys_ws_operation_eae13647839232100d019ea6feaad38d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-02 11:14:33</sys_updated_on>
+        <web_service_definition display_value="kkif">dc30b243839232100d019ea6feaad3d8</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>

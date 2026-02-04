@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix">
+    <sys_script_fix action="INSERT_OR_UPDATE">
+        <before>false</before>
+        <description/>
+        <name>Test Call Rest Message</name>
+        <record_for_rollback>true</record_for_rollback>
+        <script><![CDATA[try {
+
+    var r = new sn_ws.RESTMessageV2('x_1897089_integr_0.Test Rest Message', 'GetList');
+
+
+
+    var response = r.executeAsync();
+   response.waitForResponse(400000);
+    var responseBody = response.getBody();
+    var httpStatus = response.getStatusCode();
+    console.log(responseBody);
+
+    var gr = new GlideRecord("cmdb_ci_computer");
+    gr.initialize();
+    gr.name = "test5";
+    gr.short_description = responseBody;
+    gr.insert();
+
+
+} catch (ex) {
+    var message = ex.message;
+}]]></script>
+        <sys_class_name>sys_script_fix</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-03 08:57:51</sys_created_on>
+        <sys_id>0d167346837ab2100d019ea6feaad38d</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>Test Call Rest Message</sys_name>
+        <sys_package display_value="IntegrationFramework" source="x_1897089_integr_0">09305fc2835272100d019ea6feaad31b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</sys_scope>
+        <sys_update_name>sys_script_fix_0d167346837ab2100d019ea6feaad38d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-03 09:10:57</sys_updated_on>
+        <unloadable>false</unloadable>
+    </sys_script_fix>
+</record_update>

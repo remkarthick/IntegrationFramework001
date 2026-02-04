@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="6951d386835272100d019ea6feaad313" label="Mapping" max_length="40" name="x_1897089_integr_0_mapping" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="HTTPMethod" mandatory="true" max_length="40" name="httpmethod" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="GET" sequence="0" value="GET"/>
+                <element inactive_on_update="false" label="PUT" sequence="2" value="PUT"/>
+                <element inactive_on_update="false" label="POST" sequence="1" value="POST"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false,ref_ac_columns=web_service_definition;,ref_ac_columns_search=true,ref_auto_completer=AJAXTableCompleter" label="ScriptedRestResource" max_length="32" name="scriptedrestresource" reference="sys_ws_operation" type="reference"/>
+        <element choice="3" label="Direction" mandatory="true" max_length="40" name="direction" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Inbound" sequence="0" value="inbound"/>
+                <element inactive_on_update="false" label="Outbound" sequence="1" value="outbound"/>
+            </choice>
+        </element>
+        <element label="SamplePayload" max_length="4000" name="samplepayload" type="string"/>
+        <element label="TargetURL" max_length="32" name="targeturl" reference="sys_rest_message_fn" type="reference"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="APPID" max_length="100" name="appid" type="string"/>
+        <element label="E2EIntegrationPath" mandatory="true" max_length="255" name="e2eintegrationpath" type="string"/>
+        <element label="Active" max_length="255" name="active" type="boolean"/>
+        <element label="ProcessorScript" max_length="32" name="processorscript" reference="sys_script_include" type="reference"/>
+        <element label="Template" max_length="4000" name="template" type="simple_name_values"/>
+        <index name="index">
+            <element name="processorscript"/>
+        </index>
+        <index name="index2">
+            <element name="scriptedrestresource"/>
+        </index>
+        <index name="index3">
+            <element name="sys_class_name"/>
+        </index>
+        <index name="index4">
+            <element name="targeturl"/>
+        </index>
+    </element>
+</database>

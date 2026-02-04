@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn">
+    <sys_rest_message_fn action="INSERT_OR_UPDATE">
+        <authentication_type>inherit_from_parent</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <content/>
+        <function_name>GetList</function_name>
+        <http_method>get</http_method>
+        <lock>false</lock>
+        <oauth2_profile/>
+        <protocol_name/>
+        <qualified_name>Test Rest Message [ GetList ]</qualified_name>
+        <rest_endpoint>https://jsonplaceholder.typicode.com/todos/1</rest_endpoint>
+        <rest_message display_value="Test Rest Message">6bb57706837ab2100d019ea6feaad30a</rest_message>
+        <sys_class_name>sys_rest_message_fn</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-03 08:56:11</sys_created_on>
+        <sys_id>f7d5bb06837ab2100d019ea6feaad379</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>GetList</sys_name>
+        <sys_package display_value="IntegrationFramework" source="x_1897089_integr_0">09305fc2835272100d019ea6feaad31b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</sys_scope>
+        <sys_update_name>sys_rest_message_fn_f7d5bb06837ab2100d019ea6feaad379</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-03 09:01:14</sys_updated_on>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mid_server/>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message_fn>
+</record_update>

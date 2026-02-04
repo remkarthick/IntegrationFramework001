@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_formatter">
+    <sys_ui_formatter action="DELETE">
+        <active>true</active>
+        <angular_module/>
+        <formatter/>
+        <name>XBookCalender</name>
+        <seismic_component/>
+        <sys_class_name>sys_ui_formatter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-28 09:08:44</sys_created_on>
+        <sys_id>25bef454833232100d019ea6feaad349</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>XBookCalender</sys_name>
+        <sys_package display_value="IntegrationFramework" source="x_1897089_integr_0">09305fc2835272100d019ea6feaad31b</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</sys_scope>
+        <sys_update_name>sys_ui_formatter_25bef454833232100d019ea6feaad349</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-28 09:08:44</sys_updated_on>
+        <table>change_request</table>
+        <type>formatter</type>
+    </sys_ui_formatter>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</application>
+        <file_path/>
+        <instance_id>b854c4bddb16b5dc2f082a59139619e7</instance_id>
+        <instance_name>dev203933</instance_name>
+        <name>sys_ui_formatter_25bef454833232100d019ea6feaad349</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_formatter"><sys_ui_formatter action="INSERT_OR_UPDATE"><active>true</active><angular_module/><formatter/><name>XBookCalender</name><seismic_component/><sys_class_name>sys_ui_formatter</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-28 09:08:44</sys_created_on><sys_id>25bef454833232100d019ea6feaad349</sys_id><sys_mod_count>0</sys_mod_count><sys_name>XBookCalender</sys_name><sys_package display_value="IntegrationFramework" source="x_1897089_integr_0">09305fc2835272100d019ea6feaad31b</sys_package><sys_policy/><sys_scope display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</sys_scope><sys_update_name>sys_ui_formatter_25bef454833232100d019ea6feaad349</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-28 09:08:44</sys_updated_on><table>change_request</table><type>formatter</type></sys_ui_formatter></record_update>]]></payload>
+        <payload_hash>-1461013713</payload_hash>
+        <record_name>XBookCalender</record_name>
+        <reverted_from/>
+        <source>d41cee0b835232100d019ea6feaad3a8</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-28 09:08:44</sys_created_on>
+        <sys_id>2d4fb0d4833232100d019ea6feaad3fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c03dcbff80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-28 09:08:44</sys_updated_on>
+        <type>UI Formatter</type>
+        <update_guid>e54fb0d4473232108681d513f7bae9f9</update_guid>
+        <update_guid_history>e54fb0d4473232108681d513f7bae9f9:-1461013713</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-30 09:47:19</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_formatter">sys_ui_formatter</sys_db_object>
+        <sys_id>022a79a6dc124f82ba1db35d64a573e9</sys_id>
+        <sys_metadata>25bef454833232100d019ea6feaad349</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>XBookCalender</sys_name>
+        <sys_package display_value="IntegrationFramework" source="x_1897089_integr_0">09305fc2835272100d019ea6feaad31b</sys_package>
+        <sys_parent display_value="Change Request">563347210c6432108bb2ce4d4ed10e65</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</sys_scope>
+        <sys_scope_delete display_value="">33dbaf620cf944bca0ea580e057cf844</sys_scope_delete>
+        <sys_update_name>sys_ui_formatter_25bef454833232100d019ea6feaad349</sys_update_name>
+        <sys_update_version display_value="sys_ui_formatter_25bef454833232100d019ea6feaad349">2d4fb0d4833232100d019ea6feaad3fa</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-30 09:47:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b7709b7d837632100d019ea6feaad39b" label="Inbound" max_length="40" name="x_1897089_integr_0_inbound" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="TableName" max_length="50" name="tablename" type="string"/>
+        <element label="Payload" max_length="4000" name="payload" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1897089_integr_0.IncidentGenericPostProcessor</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>new x_1897089_integr_0.IncidentGenericPostProcessor().createIncident();</description>
+        <mobile_callable>false</mobile_callable>
+        <name>IncidentGenericPostProcessor</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var IncidentGenericPostProcessor = Class.create();
+IncidentGenericPostProcessor.prototype = {
+    initialize: function() {},
+    createIncident: function() {
+        //new x_1897089_integr_0.IncidentGenericPostProcessor().createIncident();
+        // to be added in function parameter
+        var payloadStr = "";
+        var mappingStr = "";
+
+        //get payloadStr : should be passed as part of function parameter
+        var grInbound = new GlideRecord("x_1897089_integr_0_inbound");
+        grInbound.get("963157fd837632100d019ea6feaad3cb");
+        grInbound.query();
+        payloadStr = grInbound.payload;
+
+        //get mappingStr : should be passed as part of function parameter
+        var grMapping = new GlideRecord("x_1897089_integr_0_mapping");
+        grMapping.get("e0db0735837632100d019ea6feaad326");
+        grMapping.query();
+        mappingStr = grMapping.template;
+
+
+        var gjp = new GlideJsonPath(payloadStr);
+        var mapping = JSON.parse(mappingStr);
+
+        var inc = new GlideRecord('incident');
+        inc.initialize();
+
+        for (var key in mapping) {
+            this.applyMapping(inc, gjp, key, mapping[key]);
+        }
+
+        return inc.insert();
+    },
+
+    applyMapping: function(inc, gjp, key, mapValue) {
+
+        /* 
+        	If the key represents a function, handle it using function mapping. 
+            The mapValue & hardcore handling are ignored in this case, which is why we use a return statement here.
+        */
+        if (this.isFunctionMapping(key)) {
+            this.handleFunctionMapping(inc, gjp, key, mapValue);
+            return;
+        }
+
+        /*
+ 			If the key is not a function and mapValue is a JSONPath, handle it as a JSONPath mapping. 
+ 			Hardcoded mapping is skipped in this case, which is why we use a return statement.
+		*/
+        if (this.isJsonPath(mapValue)) {
+            this.handleJsonPathMapping(inc, gjp, key, mapValue);
+            return;
+        }
+
+        this.handleHardcodedMapping(inc, key, mapValue);
+    },
+
+
+    isFunctionMapping: function(key) {
+        return key.endsWith('()');
+    },
+
+    isJsonPath: function(value) {
+        return value.startsWith('$');
+    },
+
+    handleFunctionMapping: function(inc, gjp, key, jsonPath) {
+        var fnName = key.replace('()', '');
+        this[fnName](inc, gjp, jsonPath);
+
+    },
+
+    handleJsonPathMapping: function(inc, gjp, fieldName, jsonPath) {
+        var rawValue = gjp.read(jsonPath);
+		
+		//console.log("typeof : " + Object.prototype.toString.call(rawValue));
+        if (rawValue === null || rawValue === undefined) {
+            return;
+        }
+        var value = this.normalizeValue(rawValue);
+        inc[fieldName] = value;
+    },
+
+    //Normalize Value for Data returned from JSONPath as it will be array
+    normalizeValue: function(value) {
+
+        // Array → first element
+        if (Object.prototype.toString.call(value)=="[object Array]") {
+            console.log("Found an Array ................");
+            return value.length > 0 ? value[0] : '';
+        }
+
+        // Object → stringify (rare case)
+        if (typeof value === 'object') {
+            console.log("Found an Object ................");
+            return JSON.stringify(value);
+        }
+
+        return value;
+    },
+
+
+    handleHardcodedMapping: function(inc, fieldName, value) {
+        inc[fieldName] = value;
+    },
+
+    createComputer: function(inc, gjp, jsonPath) {
+		console.log("createComputer function executed");
+		var payloadExtract = gjp.read(jsonPath);
+
+		var gr=new GlideRecord("cmdb_ci_computer");
+		gr.initialize();
+		gr.name="test";
+		gr.short_description=JSON.stringify(payloadExtract);
+		gr.insert();
+        
+    },
+
+
+
+    type: 'IncidentGenericPostProcessor'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-02 11:52:45</sys_created_on>
+        <sys_id>862d8fb5837632100d019ea6feaad326</sys_id>
+        <sys_mod_count>41</sys_mod_count>
+        <sys_name>IncidentGenericPostProcessor</sys_name>
+        <sys_package display_value="IntegrationFramework" source="x_1897089_integr_0">09305fc2835272100d019ea6feaad31b</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</sys_scope>
+        <sys_update_name>sys_script_include_862d8fb5837632100d019ea6feaad326</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-03 13:30:20</sys_updated_on>
+    </sys_script_include>
+</record_update>

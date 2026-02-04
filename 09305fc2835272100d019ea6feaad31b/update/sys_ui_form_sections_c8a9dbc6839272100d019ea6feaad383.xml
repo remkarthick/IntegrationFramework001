@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="c8a9dbc6839272100d019ea6feaad383" sys_domain="global" table="x_1897089_integr_0_mapping" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-09 10:21:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4ca9dbc6839272100d019ea6feaad389</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1897089_integr_0_mapping" name="x_1897089_integr_0_mapping" sys_domain="global" view="Default view">c8a9dbc6839272100d019ea6feaad383</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1897089_integr_0_mapping" sys_domain="global" view="Default view">5651d386835272100d019ea6feaad3e8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-09 10:21:05</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-09 10:21:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>04a9dbc6839272100d019ea6feaad38b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1897089_integr_0_mapping" name="x_1897089_integr_0_mapping" sys_domain="global" view="Default view">c8a9dbc6839272100d019ea6feaad383</sys_ui_form>
+            <sys_ui_section caption="Endpoint" display_value="Endpoint" name="x_1897089_integr_0_mapping" sys_domain="global" view="Default view">04a9dbc6839272100d019ea6feaad370</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-09 10:21:05</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-09 10:21:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>00a9dbc6839272100d019ea6feaad392</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1897089_integr_0_mapping" name="x_1897089_integr_0_mapping" sys_domain="global" view="Default view">c8a9dbc6839272100d019ea6feaad383</sys_ui_form>
+            <sys_ui_section caption="Template" display_value="Template" name="x_1897089_integr_0_mapping" sys_domain="global" view="Default view">48a9dbc6839272100d019ea6feaad372</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-09 10:21:05</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-09 10:21:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>44a9dbc6839272100d019ea6feaad3a5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1897089_integr_0_mapping" name="x_1897089_integr_0_mapping" sys_domain="global" view="Default view">c8a9dbc6839272100d019ea6feaad383</sys_ui_form>
+            <sys_ui_section caption="SamplePayload" display_value="SamplePayload" name="x_1897089_integr_0_mapping" sys_domain="global" view="Default view">88a9dbc6839272100d019ea6feaad380</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-09 10:21:05</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-09 10:21:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d8a9dbc6839272100d019ea6feaad3ac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1897089_integr_0_mapping" name="x_1897089_integr_0_mapping" sys_domain="global" view="Default view">c8a9dbc6839272100d019ea6feaad383</sys_ui_form>
+            <sys_ui_section caption="System" display_value="System" name="x_1897089_integr_0_mapping" sys_domain="global" view="Default view">04a9dbc6839272100d019ea6feaad382</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-09 10:21:05</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1897089_integr_0_mapping</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-09 10:21:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c8a9dbc6839272100d019ea6feaad383</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1897089_integr_0_mapping</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="IntegrationFramework" source="x_1897089_integr_0">09305fc2835272100d019ea6feaad31b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</sys_scope>
+            <sys_update_name>sys_ui_form_sections_c8a9dbc6839272100d019ea6feaad383</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-09 10:21:05</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

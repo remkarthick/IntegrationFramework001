@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1897089_integr_0.IncidentGenericGetProcessor</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>IncidentGenericGetProcessor</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var IncidentGenericGetProcessor = Class.create();
+IncidentGenericGetProcessor.prototype = {
+    initialize: function() {},
+    generatePayload: function() {
+
+        var grMapping = new GlideRecord("x_1897089_integr_0_mapping");
+        grMapping.get("f92f5f8283d272100d019ea6feaad339");
+
+        var templateJson = grMapping.template;
+
+        var grIncident = new GlideRecord("incident");
+        grIncident.get("ed92e8d173d023002728660c4cf6a7bc");
+        grIncident.query();
+        while (grIncident.next()) {
+
+            // Walk through payload template keys
+            for (var key in templateJson) {
+                templateJson[key] = this.resolveValue(templateJson[key], grIncident);
+                //console.log(key);
+            }
+
+            return templateJson;
+
+        }
+    },
+    resolveValue: function(value, grIncident) {
+
+        // If not a placeholder, return as-is
+        if (value.indexOf('$') !== 0 && !(value.endsWith(')'))) {
+            return value;
+        }
+
+
+        // If function exists, execute it
+        if (value.endsWith(")")) {
+            var fnName = value.replace("()", "");
+			console.log(fnName);
+            return this[fnName]();
+        }
+
+        // If is a replacable field, the check if its a valid field and  return its value from the gliderecord
+        if (value.startsWith("$")) {
+            newValue = value.replaceAll("$", "");
+            if (grIncident.isValidField(newValue)) {
+                return grIncident.getValue(newValue);
+            }
+            return value;
+        }
+        // Fallback (unknown token)
+        return null;
+    },
+
+    getRelatedEntity: function() {
+        return "Iam a related entity";
+    },
+
+    getRelatedParty: function() {
+        return "Iam a related party";
+    },
+
+    type: 'IncidentGenericGetProcessor'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-27 10:28:01</sys_created_on>
+        <sys_id>6597808483f232100d019ea6feaad335</sys_id>
+        <sys_mod_count>26</sys_mod_count>
+        <sys_name>IncidentGenericGetProcessor</sys_name>
+        <sys_package display_value="IntegrationFramework" source="x_1897089_integr_0">09305fc2835272100d019ea6feaad31b</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</sys_scope>
+        <sys_update_name>sys_script_include_6597808483f232100d019ea6feaad335</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-28 13:13:50</sys_updated_on>
+    </sys_script_include>
+</record_update>

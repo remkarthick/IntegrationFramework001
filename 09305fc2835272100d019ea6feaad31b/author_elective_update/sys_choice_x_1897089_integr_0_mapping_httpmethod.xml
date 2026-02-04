@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="httpmethod" table="x_1897089_integr_0_mapping" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>httpmethod</element>
+            <name>x_1897089_integr_0_mapping</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-09 10:03:34</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>httpmethod</sys_name>
+            <sys_package display_value="IntegrationFramework" source="x_1897089_integr_0">09305fc2835272100d019ea6feaad31b</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</sys_scope>
+            <sys_update_name>sys_choice_x_1897089_integr_0_mapping_httpmethod</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-09 10:03:34</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>httpmethod</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>GET</label>
+            <language>en</language>
+            <name>x_1897089_integr_0_mapping</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-09 10:03:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-09 10:03:34</sys_updated_on>
+            <value>GET</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>httpmethod</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>POST</label>
+            <language>en</language>
+            <name>x_1897089_integr_0_mapping</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-09 10:03:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-09 10:03:35</sys_updated_on>
+            <value>POST</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>httpmethod</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>PUT</label>
+            <language>en</language>
+            <name>x_1897089_integr_0_mapping</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-09 10:03:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-09 10:03:35</sys_updated_on>
+            <value>PUT</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

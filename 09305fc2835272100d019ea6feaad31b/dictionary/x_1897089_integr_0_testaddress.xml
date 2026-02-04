@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="acad28928332f2100d019ea6feaad355" extends="sys_import_set_row" label="testaddress" max_length="40" name="x_1897089_integr_0_testaddress" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=State" label="State" max_length="40" name="u_state" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Street" label="Street" max_length="40" name="u_street" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=UserName" label="UserName" max_length="40" name="u_username" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=City" label="City" max_length="40" name="u_city" type="string"/>
+        <element label="payload" max_length="10000" name="payload" type="string"/>
+    </element>
+</database>
