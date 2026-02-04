@@ -116,7 +116,8 @@ IncidentGenericPostProcessor.prototype = {
         inc[fieldName] = value;
     },
 
-    createComputer: function(inc, gjp, jsonPath) {
+	// two types of functions - this is a function to create record in another table
+    execCreateComputer: function(inc, gjp, jsonPath) {
 		console.log("createComputer function executed");
 		var payloadExtract = gjp.read(jsonPath);
 
@@ -128,6 +129,14 @@ IncidentGenericPostProcessor.prototype = {
         
     },
 
+		// two types of functions - this is a function to manipulate the data from the payload and update the gliderecord map for the current table 
+
+	mapWorkNote: function(inc, gjp, jsonPath) {
+		inc["description"] = "sample12345";
+		inc["work_notes"] = "sample12345";
+		inc["comments"] = "sample12345";
+        
+    },
 
 
     type: 'IncidentGenericPostProcessor'
@@ -136,13 +145,13 @@ IncidentGenericPostProcessor.prototype = {
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-02-02 11:52:45</sys_created_on>
         <sys_id>862d8fb5837632100d019ea6feaad326</sys_id>
-        <sys_mod_count>41</sys_mod_count>
+        <sys_mod_count>48</sys_mod_count>
         <sys_name>IncidentGenericPostProcessor</sys_name>
         <sys_package display_value="IntegrationFramework" source="x_1897089_integr_0">09305fc2835272100d019ea6feaad31b</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="IntegrationFramework">09305fc2835272100d019ea6feaad31b</sys_scope>
         <sys_update_name>sys_script_include_862d8fb5837632100d019ea6feaad326</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-02-03 13:30:20</sys_updated_on>
+        <sys_updated_on>2026-02-04 09:27:27</sys_updated_on>
     </sys_script_include>
 </record_update>
